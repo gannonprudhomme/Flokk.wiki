@@ -34,7 +34,9 @@ Once you've done these steps, open `Flokk.xcworkspace` and Build the project to 
 Once everything is up and running, get started running it on your iPhone(I assume you know how to do this already, message me if not) and make an account with Flokk and mess around a bit with it to get familiar with the app and what it can do.
 
 ## Switching to the right branch
-When you initially clone the repository, you are automatically on the master branch. However at this moment, I am on the `mvc-refactor` branch, where I have basically deleted all of the previous code and am writing it again, this time following the MVC design patterns, as well as implementing unit testing. Likewise, you will also be working on the mvc-refactor branch for the time being. Once we have the mvc-refactor branch implemented to the point that the app is usable, we will _merge_ the `mvc-refactor` branch into the `master` branch, which basically makes the master branch reflect all of the changes within the `mvc-refactor` branch.
+When you initially clone the repository, you are automatically on the master branch. However at this moment, I am on the `mvc-refactor` branch, where I have basically deleted all of the previous code and am writing it again, this time following the MVC design patterns, as well as implementing unit testing. Likewise, you will also be working on the mvc-refactor branch for the time being. 
+
+Once we have the mvc-refactor branch implemented to the point that the app is usable, we will _merge_ the `mvc-refactor` branch into the `master` branch, which basically makes the master branch reflect all of the changes within the `mvc-refactor` branch.
 
 ## What's next
 Check out [Important Git Commands]() to familiarize yourself more with Git commands
