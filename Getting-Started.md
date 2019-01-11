@@ -23,5 +23,7 @@ Once its installed, in order to make sure you have all of the dependencies downl
 
 `pod update`
 
+You will most likely have to add your account in the settings page, as well as change the bundle identifier, which you can basically just make up some name/url, I currently have it as `flokk123`
+
 ## Run the project
-Once you've done these steps, open `Flokk.xcworkspace` and press Build the project to make sure everything is working. If it's not, send me a message on Slack and I'll help you out.
+Once you've done these steps, open `Flokk.xcworkspace` and Build the project to make sure everything is working. If it's not, send me a message on Slack and I'll help you out.
