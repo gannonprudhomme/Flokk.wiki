@@ -18,7 +18,7 @@ Now, all you have to do is connect your actual GitHub account to Git on your com
 ## Setting up the workspace
 If you don't already have Cocoapods installed, run
 
-`like sudo gem install cocoapods` or something
+`sudo gem install cocoapods`
 
 Once its installed, in order to make sure you have all of the dependencies downloaded run
 
