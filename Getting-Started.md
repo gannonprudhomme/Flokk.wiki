@@ -13,7 +13,12 @@ Then, run ```git clone``` to download a copy of the GitHub repository. This not 
 
 Now, all you have to do is connect your actual GitHub account to Git on your computer. If you skipped this step, you could still(in most cases) commit and push to the repository, but your commits wouldn't be connected to your account, and it would make your GitHub commits say they're from some anonymous user.
 
-(Steps here)
+You should just be able to type your name and email into the git's config. To do this, run
+
+`git config --global user.name "Gannon Prudhomme"`
+`git config --global user.email "gannonprudhomme@gmail.com`
+
+Of course, you'll want to enter your information, not mine :). Once you try to interact with the repository, it should prompt you to enter your GitHub password.
 
 ## Setting up the workspace
 If you don't already have Cocoapods installed, run
@@ -35,6 +40,14 @@ Once everything is up and running, get started running it on your iPhone(I assum
 
 ## Switching to the right branch
 When you initially clone the repository, you are automatically on the master branch. However at this moment, I am on the `mvc-refactor` branch, where I have basically deleted all of the previous code and am writing it again, this time following the MVC design patterns, as well as implementing unit testing. Likewise, you will also be working on the mvc-refactor branch for the time being. 
+
+Thus, you will want to switch to the `mvc-refactor` branch of Flokk. To do this, when you're in the Flokk folder in Terminal, run
+
+`git checkout mvc-refactor`
+
+To make sure your code is up to date, run
+
+`git pull`
 
 Once we have the mvc-refactor branch implemented to the point that the app is usable, we will _merge_ the `mvc-refactor` branch into the `master` branch, which basically makes the master branch reflect all of the changes within the `mvc-refactor` branch.
 
