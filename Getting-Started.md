@@ -39,6 +39,6 @@ When you initially clone the repository, you are automatically on the master bra
 Once we have the mvc-refactor branch implemented to the point that the app is usable, we will _merge_ the `mvc-refactor` branch into the `master` branch, which basically makes the master branch reflect all of the changes within the `mvc-refactor` branch.
 
 ## What's next
-Check out [Important Git Commands]() to familiarize yourself more with Git commands
+Check out [Important Git Commands](https://github.com/gannonprudhomme/Flokk/wiki/Important-Git-Commands) to familiarize yourself more with Git commands
 
-Check out [Unit Testing]() to learn about how we're going to use unit testing and why it's important/how much it will help us
+Check out [Unit Testing](https://github.com/gannonprudhomme/Flokk/wiki/Unit-Testing) to learn about how we're going to use unit testing and why it's important/how much it will help us
