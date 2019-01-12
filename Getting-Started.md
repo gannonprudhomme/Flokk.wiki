@@ -26,7 +26,9 @@ If you don't already have Cocoapods installed, run
 
 `sudo gem install cocoapods`
 
-Once its installed, in order to make sure you have all of the dependencies downloaded run
+
+
+Once its installed, run `cd Flokk` to enter the folder. Next, in order to make sure you have all of the dependencies downloaded, run
 
 `pod install` and
 
