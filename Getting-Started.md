@@ -17,7 +17,7 @@ You should just be able to type your name and email into the git's config. To do
 
 `git config --global user.name "Gannon Prudhomme"`
 
-`git config --global user.email "gannonprudhomme@gmail.com`
+`git config --global user.email "youremail@gmail.com`
 
 Of course, you'll want to enter your information, not mine :). Once you try to interact with the repository, it should prompt you to enter your GitHub password.
 
